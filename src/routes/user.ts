@@ -5,7 +5,7 @@ const user = new Hono<AppEnv>();
 
 user.get("/me", (c) => {
   const authUser = c.get("user");
-  return c.json({ authUser });
+  return c.json({ authUsera });
 });
 
 export default user;
