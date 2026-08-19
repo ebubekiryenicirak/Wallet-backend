@@ -1,0 +1,14 @@
+# deps
+node_modules/
+
+# env
+.env
+.env.*
+!.env.example
+
+# editor / tooling
+.claude/
+.DS_Store
+
+# logs
+*.log
